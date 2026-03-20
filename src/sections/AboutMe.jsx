@@ -1,6 +1,6 @@
 import { Pencil, Eye, Diamond } from 'lucide-react';
 import './AboutMe.css';
-import profileImg from '../assets/ujjawal.png';
+import profileImg from '../assets/ujjawal.webp';
 
 const AboutMe = () => {
   return (
@@ -8,7 +8,7 @@ const AboutMe = () => {
       <div className="hero-content">
         <div className="profile-container">
           <div className="profile-img-placeholder">
-            <img src={profileImg} alt="Ujjawal Gupta" className="avatar-blob" style={{ objectFit: 'cover' }} />
+            <img src={profileImg} alt="Ujjawal Gupta" className="avatar-blob" style={{ objectFit: 'cover' }}/>
           </div>
           <div className="handwriting-annotation">
             <svg width="40" height="20" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg" className="scribble-arrow">
