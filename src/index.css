@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Kalam:wght@400;700&display=swap');
+
+:root {
+  --font-main: 'Inter', sans-serif;
+  --font-hand: 'Kalam', cursive;
+  
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  
+  --color-yellow: #fde047;
+  --color-blue: #93c5fb;
+  --color-pink: #f9a8d4;
+  --color-light-pink: #fbcfe8;
+  --color-green: #86efac;
+
+  --border-thick: 3px solid #000000;
+  --shadow-solid: 6px 6px 0px #000000;
+  --shadow-solid-sm: 4px 4px 0px #000000;
+  
+  --grid-pattern: radial-gradient(#d1d1d1 1.5px, transparent 1.5px);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  background-image: var(--grid-pattern);
+  background-size: 24px 24px;
+  background-position: 0 0;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Base Utility Classes for Neobrutalism */
+.neo-box {
+  border: var(--border-thick);
+  background-color: #fff;
+  box-shadow: var(--shadow-solid);
+  transition: all 0.2s ease;
+}
+
+.neo-box:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 4px 4px 0px #000000;
+}
+
+.neo-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  font-family: var(--font-main);
+  border: var(--border-thick);
+  background-color: var(--text-color);
+  color: var(--bg-color);
+  cursor: pointer;
+  box-shadow: var(--shadow-solid-sm);
+  transition: all 0.2s ease;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.neo-button:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.neo-button.secondary {
+  background-color: #fff;
+  color: var(--text-color);
+}
+
+.neo-button.yellow { background-color: var(--color-yellow); color: var(--text-color); }
+.neo-button.blue { background-color: var(--color-blue); color: var(--text-color); }
+.neo-button.pink { background-color: var(--color-pink); color: var(--text-color); }
+
+.text-highlight {
+  display: inline-block;
+  position: relative;
+  z-index: 1;
+}
+
+.text-highlight::after {
+  content: '';
+  position: absolute;
+  bottom: 10%;
+  left: -2%;
+  width: 104%;
+  height: 40%;
+  background-color: var(--color-light-pink);
+  z-index: -1;
+  transform: rotate(-1deg);
+}
+
+.handwritten {
+  font-family: var(--font-hand);
+  font-size: 1.5rem;
+  color: var(--text-color);
+}
+
+/* Hand-drawn marker highlights like the "What I do?" block with pink bg */
+.marker-label {
+  display: inline-block;
+  font-family: var(--font-main);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  background-color: var(--color-light-pink);
+  border: 2px solid #000;
+}
+.marker-label.blue { background-color: var(--color-blue); }
+.marker-label.yellow { background-color: var(--color-yellow); }
+.marker-label.green { background-color: var(--color-green); }
+
+.section-container {
+  padding: 6rem 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.section-title-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.arrow-icon {
+  width: 40px;
+  height: 40px;
+  margin-top: 10px;
+  margin-left: 20px;
+  opacity: 0.8;
+}
+
+/* Form Styles */
+.neo-input, .neo-textarea {
+  width: 100%;
+  padding: 0.75rem;
+  font-family: var(--font-main);
+  font-size: 1rem;
+  border: var(--border-thick);
+  background-color: #fff;
+  box-shadow: var(--shadow-solid-sm);
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.neo-input:focus, .neo-textarea:focus {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.neo-textarea {
+  resize: vertical;
+  min-height: 120px;
+}

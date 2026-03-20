@@ -1,0 +1,78 @@
+.certificates-section {
+  padding-top: 4rem;
+}
+
+.certificates-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.certificates-nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.icon-btn {
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.certificates-carousel {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 1rem 0.5rem 2rem 0.5rem;
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.certificates-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.cert-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem;
+  min-width: 350px;
+  flex-shrink: 0;
+}
+
+.cert-card.yellow { background-color: var(--color-yellow); }
+.cert-card.blue { background-color: var(--color-blue); }
+.cert-card.pink { background-color: var(--color-pink); }
+
+.cert-icon {
+  background-color: #fff;
+  padding: 1rem;
+  border: 2px solid #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cert-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.cert-issuer {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.cert-date {
+  font-family: var(--font-hand);
+  font-size: 1.1rem;
+  color: #333;
+}

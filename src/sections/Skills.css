@@ -1,0 +1,51 @@
+.skills-section {
+  padding-top: 4rem;
+}
+
+.skills-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 3rem;
+  justify-content: center;
+}
+
+.filter-btn {
+  padding: 0.5rem 1.2rem;
+  font-size: 0.9rem;
+  border-radius: 40px; /* Pill shape for filters */
+}
+
+.filter-btn.active {
+  background-color: var(--color-pink);
+  color: var(--text-color);
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.skill-card {
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: default;
+}
+
+.skill-card.yellow { background-color: var(--color-yellow); }
+.skill-card.blue { background-color: var(--color-blue); }
+.skill-card.pink { background-color: var(--color-pink); }
+.skill-card.green { background-color: var(--color-green); }
+
+.skill-card:hover {
+  transform: scale(1.05) rotate(-2deg);
+}

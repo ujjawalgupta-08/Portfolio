@@ -1,0 +1,128 @@
+.education-section {
+  padding-top: 4rem;
+}
+
+.timeline-container {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.timeline-line {
+  position: absolute;
+  left: 38px;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background-color: var(--text-color);
+  z-index: 0;
+}
+
+.timeline-items {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  position: relative;
+  z-index: 1;
+}
+
+.timeline-item {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.timeline-number {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 800;
+  border-radius: 8px; /* Slight rounding for variation */
+  flex-shrink: 0;
+}
+
+.timeline-number.yellow { background-color: var(--color-yellow); }
+.timeline-number.blue { background-color: var(--color-blue); }
+.timeline-number.pink { background-color: var(--color-pink); }
+
+.timeline-content {
+  background-color: #fff;
+  padding: 1.5rem 2rem;
+  border: var(--border-thick);
+  box-shadow: var(--shadow-solid-sm);
+  flex-grow: 1;
+  position: relative;
+}
+
+/* Arrow pointing to number */
+.timeline-content::before {
+  content: '';
+  position: absolute;
+  left: -20px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-width: 10px 20px 10px 0;
+  border-style: solid;
+  border-color: transparent var(--text-color) transparent transparent;
+}
+
+.timeline-content::after {
+  content: '';
+  position: absolute;
+  left: -15px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-width: 8px 16px 8px 0;
+  border-style: solid;
+  border-color: transparent #fff transparent transparent;
+}
+
+.education-level {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.education-institution {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.education-meta {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.education-year {
+  font-family: var(--font-hand);
+  font-size: 1.2rem;
+  color: #555;
+}
+
+@media (max-width: 600px) {
+  .timeline-container {
+    padding-left: 10px;
+  }
+  .timeline-line {
+    left: 20px;
+  }
+  .timeline-item {
+    gap: 1rem;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .timeline-number {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+    z-index: 2;
+  }
+  .timeline-content::before, .timeline-content::after {
+    display: none;
+  }
+}

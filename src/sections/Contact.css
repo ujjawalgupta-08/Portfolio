@@ -1,0 +1,85 @@
+.contact-section {
+  padding-top: 4rem;
+  padding-bottom: 6rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 4rem;
+  margin-top: 2rem;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.mb-4 {
+  margin-bottom: 2rem;
+}
+
+.info-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.info-icon {
+  background-color: var(--color-yellow);
+  padding: 0.5rem;
+  border-radius: 50%;
+  border: 2px solid #000;
+  width: 40px;
+  height: 40px;
+}
+
+.contact-form {
+  padding: 3rem;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+/* Specific styling for the labels resembling the design (highlight behind text, or tags) */
+.label-tag {
+  margin-bottom: 0.5rem;
+  display: inline-block;
+  font-size: 1rem;
+  transform: rotate(-1deg);
+}
+
+.submit-btn {
+  align-self: flex-end;
+  background-color: #000;
+  color: #fff;
+  padding: 1rem 3rem;
+  font-size: 1.1rem;
+}
+
+.submit-btn:hover {
+  background-color: #222;
+}
+
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}

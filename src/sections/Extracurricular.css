@@ -1,0 +1,65 @@
+.extracurricular-section {
+  padding-top: 4rem;
+}
+
+.extracurricular-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.activity-box {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: transform 0.2s ease;
+}
+
+.activity-box.yellow { background-color: var(--color-yellow); }
+.activity-box.pink { background-color: var(--color-pink); }
+.activity-box.blue { background-color: var(--color-blue); }
+
+.activity-box:hover {
+  transform: translateY(-5px);
+}
+
+.activity-icon-wrap {
+  width: 50px;
+  height: 50px;
+  border: var(--border-thick);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  margin-bottom: 1.5rem;
+  box-shadow: 2px 2px 0 #000;
+}
+
+.activity-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.activity-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+
+
+.activity-year {
+  font-family: var(--font-hand);
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.activity-desc {
+  font-size: 1rem;
+  line-height: 1.6;
+}

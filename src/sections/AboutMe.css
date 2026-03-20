@@ -1,0 +1,175 @@
+.about-section {
+  padding-top: 10rem;
+}
+
+.hero-content {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: 6rem;
+}
+
+.profile-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.avatar-blob {
+  width: 180px;
+  height: 180px;
+  background-color: #000;
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  position: relative;
+}
+
+.avatar-blob .eye {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: white;
+  border-radius: 50%;
+  top: 25px;
+  left: 15px;
+}
+.avatar-blob .eye.right {
+  left: 35px;
+}
+.avatar-blob .mouth {
+  position: absolute;
+  width: 20px;
+  height: 10px;
+  border-bottom: 3px solid white;
+  border-radius: 50%;
+  top: 35px;
+  left: 20px;
+}
+
+.handwriting-annotation {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.handwriting-text {
+  font-family: var(--font-hand);
+  font-size: 1.2rem;
+  transform: rotate(-5deg);
+}
+
+.main-title {
+  grid-column: 1 / 2;
+  font-size: 4.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.hero-description {
+  grid-column: 2 / 3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding-left: 2rem;
+}
+
+.what-i-do {
+  position: relative;
+  margin-bottom: 6rem;
+}
+
+.annotation-container {
+  margin-bottom: 2rem;
+}
+
+.curly-arrow {
+  display: block;
+  margin-top: 10px;
+  margin-left: 20px;
+}
+
+.sticky-notes-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 2rem 0;
+}
+
+.sticky-note {
+  padding: 2rem;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.sticky-note.yellow { background-color: var(--color-yellow); }
+.sticky-note.blue { background-color: var(--color-blue); }
+.sticky-note.pink { background-color: var(--color-pink); }
+
+.left-tilt { transform: rotate(-3deg); }
+.center-tilt { transform: rotate(1deg) translateY(20px); }
+.right-tilt { transform: rotate(4deg); }
+
+.note-header {
+  position: absolute;
+  top: -10px;
+  right: 20px;
+}
+
+.small-tag {
+  font-size: 0.8rem;
+  transform: rotate(5deg);
+}
+
+.note-icon {
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.sticky-note h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.quick-facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 4rem;
+}
+
+.fact-box {
+  padding: 1.5rem;
+}
+
+.fact-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 900px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+  }
+  .hero-description {
+    grid-column: 1 / 2;
+    padding-left: 0;
+  }
+  .sticky-notes-container {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .left-tilt, .center-tilt, .right-tilt {
+    transform: none;
+  }
+  .quick-facts {
+    grid-template-columns: 1fr;
+  }
+}
