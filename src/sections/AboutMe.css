@@ -35,9 +35,11 @@
   top: 25px;
   left: 15px;
 }
+
 .avatar-blob .eye.right {
   left: 35px;
 }
+
 .avatar-blob .mouth {
   position: absolute;
   width: 20px;
@@ -107,13 +109,29 @@
   position: relative;
 }
 
-.sticky-note.yellow { background-color: var(--color-yellow); }
-.sticky-note.blue { background-color: var(--color-blue); }
-.sticky-note.pink { background-color: var(--color-pink); }
+.sticky-note.yellow {
+  background-color: var(--color-yellow);
+}
 
-.left-tilt { transform: rotate(-3deg); }
-.center-tilt { transform: rotate(1deg) translateY(20px); }
-.right-tilt { transform: rotate(4deg); }
+.sticky-note.blue {
+  background-color: var(--color-blue);
+}
+
+.sticky-note.pink {
+  background-color: var(--color-pink);
+}
+
+.left-tilt {
+  transform: rotate(-3deg);
+}
+
+.center-tilt {
+  transform: rotate(1deg) translateY(20px);
+}
+
+.right-tilt {
+  transform: rotate(4deg);
+}
 
 .note-header {
   position: absolute;
@@ -158,17 +176,23 @@
   .hero-content {
     grid-template-columns: 1fr;
   }
+
   .hero-description {
     grid-column: 1 / 2;
     padding-left: 0;
   }
+
   .sticky-notes-container {
     grid-template-columns: 1fr;
     gap: 3rem;
   }
-  .left-tilt, .center-tilt, .right-tilt {
+
+  .left-tilt,
+  .center-tilt,
+  .right-tilt {
     transform: none;
   }
+
   .quick-facts {
     grid-template-columns: 1fr;
   }

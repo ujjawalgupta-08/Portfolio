@@ -5,25 +5,29 @@ import profileImg from '../assets/ujjawal.webp';
 const AboutMe = () => {
   return (
     <section id="about" className="section-container about-section">
-      <div className="hero-content">
-        <div className="profile-container">
-          <div className="profile-img-placeholder">
-            <img src={profileImg} alt="Ujjawal Gupta" className="avatar-blob" style={{ objectFit: 'cover' }}/>
+      <div className="hero-content" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '2rem' }}>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '2rem', flexWrap: 'wrap' }}>
+          <div className="profile-container" style={{ margin: 0 }}>
+            <div className="profile-img-placeholder">
+              <img src={profileImg} alt="Ujjawal Gupta" className="avatar-blob" style={{ objectFit: 'cover' }} />
+            </div>
+            <div className="handwriting-annotation">
+              <svg width="40" height="20" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg" className="scribble-arrow">
+                <path d="M5 15Q20 5 40 15T55 15M45 5L55 15L45 25" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+              <span className="marker-label pink handwriting-text">Ujjawal Gupta</span>
+            </div>
           </div>
-          <div className="handwriting-annotation">
-            <svg width="40" height="20" viewBox="0 0 60 30" fill="none" xmlns="http://www.w3.org/2000/svg" className="scribble-arrow">
-              <path d="M5 15Q20 5 40 15T55 15M45 5L55 15L45 25" stroke="black" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-            <span className="marker-label pink handwriting-text">Ujjawal Gupta</span>
-          </div>
+
+          <h1 className="main-title" style={{ margin: 0 }}>
+            I <span className="text-highlight">develop</span> top<br />notch websites
+          </h1>
         </div>
 
-        <h1 className="main-title">
-          I <span className="text-highlight">develop</span> top<br />notch websites
-        </h1>
-
-        <div className="hero-description">
-          <p className="handwritten">I transform data into insights and ideas into visual stories.</p>
+        <div className="hero-description" style={{ alignItems: 'center', textAlign: 'center', paddingLeft: 0, maxWidth: '900px' }}>
+          <p className="handwritten">I’m someone who likes turning ideas into working products. As a Computer Science student, I’ve built a foundation in web development and programming, and I’m now focusing on mastering backend systems.
+            What sets me apart is my interest in building meaningful solutions—whether it’s improving user experience, solving practical problems, or experimenting with innovative concepts. I don’t just learn concepts—I try to apply them.
+          </p>
           <a href="#contact" className="neo-button">Contact me</a>
         </div>
       </div>
