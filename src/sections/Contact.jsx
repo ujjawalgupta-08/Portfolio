@@ -18,7 +18,7 @@ const Contact = () => {
       // Use mailto as a fallback to open exactly what user requested without backend
       const subject = `Portfolio Contact from ${formData.name}`;
       const body = `Name: ${formData.name}%0D%0AEmail: ${formData.email}%0D%0A%0D%0AProject Details:%0D%0A${formData.project}`;
-      window.location.href = `mailto:youremail@example.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:ujjawalg333@gmail.com?subject=${subject}&body=${body}`;
    };
 
    return (
